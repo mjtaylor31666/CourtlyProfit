@@ -1,0 +1,21 @@
+{
+  "Author": "mjtaylor31666",
+  "Name": "Courtly Profit",
+  "InternalName": "CourtlyProfit",
+  "AssemblyVersion": "1.0.0.0",
+  "Description": "Compare Courtly Lover Blacksmith weapons, optimize whole-stack material purchases on Primal, and estimate HQ sale profit using Universalis.",
+  "Punchline": "The cheapest materials and the most profitable Courtly Lover weapon.",
+  "ApplicableVersion": "any",
+  "DalamudApiLevel": 15,
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "CanUnloadAsync": false,
+  "Tags": [
+    "crafting",
+    "market",
+    "gil",
+    "blacksmith"
+  ],
+  "RepoUrl": "https://github.com/mjtaylor31666/CourtlyProfit",
+  "Changelog": "Initial release: live Primal market comparisons, exact whole-stack material purchasing plans, HQ sales and net profit ranking."
+}
